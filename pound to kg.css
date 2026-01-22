@@ -1,0 +1,44 @@
+body {
+    background-color: rgb(226, 159, 159);
+    display: flex;            
+    flex-direction: column;   
+    align-items: center;      
+    justify-content: flex-start; 
+    min-height: 100vh;        
+    font-family: cursive;
+}
+
+h1 {
+    text-align: center;
+    color: brown;
+    margin-bottom: 20px;
+}
+
+#ek {
+    text-align: center;
+    color: brown;
+    height: 30px;
+    width: 300px;
+    border: 2px solid black;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+#ck {
+    height: 35px;
+    width: 120px;
+    background-color: grey;
+    color: brown;
+    border: 2px solid black;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+#result {
+    text-align: center;
+    font-weight: bold;
+    color: brown;
+}
